@@ -31,6 +31,11 @@
 ## 项目列表
 
 ### 2026 年 12 月 25 号添加
+#### Open Books - [GitHub](https://github.com/kaixiangliuran)
+* :white_check_mark: [见微 Tracewise](https://tracewise.sanzhigou.cn/)：网页变化监测与库存补货提醒，跟踪公开网页和商品库存，发现变化后通过邮件通知，并保留变化记录；还支持 AI 摘要和飞书通知
+* :white_check_mark: [毛选研读](https://mx.sanzhigou.cn/#/)：在线阅读《毛泽东选集》，提供原文阅读、每日语录、主题导读和个人笔记，帮助读者循序研读经典
+
+
 
 #### jordanxjason08-ironman - [GitHub](https://github.com/jordanxjason08-ironman)
 * :white_check_mark: [黑客松日历](https://hackathon.51winwin.com/)：中文黑客松赛事目录，可筛选国内和全球线上比赛，查看报名截止日、作品提交时间及官方入口，免费浏览无需注册 - [GitHub 源码](https://github.com/jordanxjason08-ironman/Hackathon)
